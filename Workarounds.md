@@ -10,6 +10,8 @@ If you are migrating from another invoicing software and need your new invoices 
 ## 2. Access Custom Fields inside the Invoice Blade Template
 Here is a code snippet that you could use in the Invoice PDF blades to insert custom fields. This is a workaround and will likely be abstracted away under a helper function in the future.
 
+[[Tutorial Video]](https://www.youtube.com/watch?v=ayAkey4mJm4)
+
 ```blade
 <!DOCTYPE html>
 <html>
